@@ -82,10 +82,10 @@
                     <span>Đăng nhập hệ thống</span>
                 </button>
 
-                <!-- 2 NÚT BẤM CHỌN NHANH MẬT KHẨU Ở DƯỚI -->
+                <!-- 2 NÚT BẤM CHỌN NHANH TÀI KHOẢN DEMO Ở DƯỚI -->
                 <div class="pt-3 border-t border-gray-100">
                     <p class="text-[11px] text-gray-500 text-center mb-2 font-medium">
-                        <i class="fas fa-key text-amber-500 mr-1"></i>Chọn nhanh tài khoản & mật khẩu:
+                        <i class="fas fa-key text-amber-500 mr-1"></i>Chọn nhanh tài khoản & mật khẩu (Demo):
                     </p>
                     <div class="grid grid-cols-2 gap-2">
                         <button type="button" onclick="quickFillManager()"
@@ -96,7 +96,7 @@
                         <button type="button" onclick="quickFillStudent()"
                             class="flex items-center justify-center space-x-1.5 py-2 px-2.5 rounded-xl border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-blue-800 text-xs font-semibold transition">
                             <i class="fas fa-user-graduate text-blue-700"></i>
-                            <span>SV (202414174)</span>
+                            <span>SV (SV_DEMO_001)</span>
                         </button>
                     </div>
                 </div>
@@ -358,23 +358,23 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Mã số SV (MSSV) *</label>
-                                <input id="accMSSV" oninput="syncUsernameFromMSSV()" placeholder="VD: 202415001" class="w-full border rounded-lg p-2 text-xs">
+                                <input id="accMSSV" oninput="syncUsernameFromMSSV()" placeholder="VD: SV_DEMO_101" class="w-full border rounded-lg p-2 text-xs">
                             </div>
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Họ và tên Sinh viên *</label>
-                                <input id="accName" placeholder="VD: Nguyễn Văn A" class="w-full border rounded-lg p-2 text-xs">
+                                <input id="accName" placeholder="VD: Sinh viên Mẫu 101" class="w-full border rounded-lg p-2 text-xs">
                             </div>
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Email Sinh viên</label>
-                                <input id="accEmail" type="email" placeholder="VD: sv@sis.hust.edu.vn" class="w-full border rounded-lg p-2 text-xs">
+                                <input id="accEmail" type="email" placeholder="VD: sv101@example.com" class="w-full border rounded-lg p-2 text-xs">
                             </div>
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Lớp / Khóa</label>
-                                <input id="accClass" placeholder="VD: Điện tử 10-K69" class="w-full border rounded-lg p-2 text-xs">
+                                <input id="accClass" placeholder="VD: Lớp Mẫu 01-K69" class="w-full border rounded-lg p-2 text-xs">
                             </div>
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Số điện thoại</label>
-                                <input id="accPhone" placeholder="VD: 0987654321" class="w-full border rounded-lg p-2 text-xs">
+                                <input id="accPhone" placeholder="VD: DEMO_PHONE_101" class="w-full border rounded-lg p-2 text-xs">
                             </div>
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Phân bổ Phòng *</label>
@@ -387,7 +387,7 @@
                             <div>
                                 <label class="text-gray-500 font-semibold block mb-0.5">Mật khẩu ban đầu *</label>
                                 <div class="flex">
-                                    <input id="accPassword" value="sv123456" placeholder="Mật khẩu..." class="w-full border border-blue-400 bg-blue-50/40 rounded-l-lg p-2 text-xs font-mono">
+                                    <input id="accPassword" value="DemoSV@2026" placeholder="Mật khẩu..." class="w-full border border-blue-400 bg-blue-50/40 rounded-l-lg p-2 text-xs font-mono">
                                     <button type="button" onclick="generateRandomPass()" title="Tạo ngẫu nhiên" class="bg-gray-200 hover:bg-gray-300 px-2.5 rounded-r-lg text-xs">
                                         <i class="fas fa-dice"></i>
                                     </button>
@@ -436,7 +436,6 @@
                                         <th class="p-2.5 bg-gray-100">Phòng &uarr;</th>
                                         <th class="p-2.5 bg-gray-100">Lớp / SĐT</th>
                                         <th class="p-2.5 bg-gray-100">Tên ĐN</th>
-                                        <th class="p-2.5 bg-gray-100">Mật khẩu</th>
                                         <th class="p-2.5 bg-gray-100">Trạng thái</th>
                                         <th class="p-2.5 bg-gray-100 text-right">Thao tác</th>
                                     </tr>
@@ -668,12 +667,12 @@
         </nav>
     </div>
 
-    <!-- ==================== MODAL THANH TOÁN VIETQR (CHỈ SINH VIÊN DÙNG) ==================== -->
+    <!-- ==================== MODAL THANH TOÁN VIETQR (DEMO) ==================== -->
     <div id="vietqrModal" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50 p-4">
         <div class="bg-white rounded-2xl p-5 w-full max-w-xs shadow-2xl text-center max-h-[90vh] overflow-y-auto">
             <div class="flex justify-between items-center border-b pb-2 mb-3">
                 <h3 class="font-bold text-sm text-gray-800">
-                    <i class="fas fa-qrcode text-red-700 mr-1"></i>Thanh toán VietQR
+                    <i class="fas fa-qrcode text-red-700 mr-1"></i>Thanh toán VietQR (Demo)
                 </h3>
                 <button onclick="closeVietQRModal()" class="text-gray-400 hover:text-gray-600 p-1">
                     <i class="fas fa-times"></i>
@@ -681,12 +680,12 @@
             </div>
 
             <div class="bg-gray-50 p-2 rounded-xl border border-gray-200 mb-2.5">
-                <img id="vietqrImg" src="" alt="Mã VietQR" class="w-48 max-w-full mx-auto rounded-lg shadow-sm border bg-white p-1">
+                <img id="vietqrImg" src="" alt="Mã VietQR Demo" class="w-48 max-w-full mx-auto rounded-lg shadow-sm border bg-white p-1">
             </div>
 
             <div class="text-[11px] text-left bg-red-50 p-2.5 rounded-lg border border-red-100 space-y-1 text-gray-700 mb-3">
-                <p>🏦 <b>Ngân hàng:</b> MB Bank</p>
-                <p>💳 <b>Số TK:</b> <span class="font-mono font-bold text-red-700">0041106300306</span></p>
+                <p>🏦 <b>Ngân hàng:</b> MB Bank (Demo)</p>
+                <p>💳 <b>Số TK:</b> <span class="font-mono font-bold text-red-700">0000000000000</span></p>
                 <p>💰 <b>Số tiền:</b> <span id="qrAmountText" class="font-bold text-red-700"></span></p>
                 <p>📝 <b>Nội dung:</b> <span id="qrContentText" class="font-mono font-bold text-blue-700 text-[10px] break-all"></span></p>
             </div>
@@ -795,15 +794,15 @@
     <script>
         const VIETQR_CONFIG = Object.freeze({
             bankId: 'MB',
-            accountNo: '0041106300306',
-            accountName: 'BAN QUAN LY KTX B5 HUST'
+            accountNo: '0000000000000',
+            accountName: 'TAI KHOAN DEMO KTX B5'
         });
 
         const SECURE_SEED_MANAGER = Object.freeze({
             username: 'quanly_b5',
-            passwordInit: 'AdminB5@2026',
-            email: 'huy.lv2414174@sis.hust.edu.vn',
-            name: 'Cô Quản lý Tòa nhà B5',
+            passwordInit: 'DemoAdmin@2026',
+            email: 'manager_demo@example.com',
+            name: 'Cô Quản lý Tòa nhà B5 (Demo)',
             role: 'manager'
         });
 
@@ -822,16 +821,16 @@
                 { id: 'B5-202', floor: 2, type: 'Phòng 6 người', capacity: 6, status: 'Đang bảo trì', assets: 'Đang bảo dưỡng hệ thống ống nước & vòi sen' }
             ],
             students: [
-                { mssv: '202414174', name: 'Lê Văn Huy', email: 'huy.lv2414174@sis.hust.edu.vn', className: 'Điện tử 10-K69', room: 'B5-101', phone: '0988123456', username: '202414174', password: 'sv123456', status: 'Đang ở', checkoutNote: '' },
-                { mssv: '202414138', name: 'Trần Thái Hợp', email: 'hop.tt2414138@sis.hust.edu.vn', className: 'Điện tử 10-K69', room: 'B5-101', phone: '0977654321', username: '202414138', password: 'sv123456', status: 'Đang ở', checkoutNote: '' },
-                { mssv: '202415201', name: 'Nguyễn Minh Tuấn', email: 'tuan.nm2415201@sis.hust.edu.vn', className: 'Tự động hóa 02-K69', room: 'B5-102', phone: '0912333444', username: '202415201', password: 'sv123456', status: 'Đang ở', checkoutNote: '' }
+                { mssv: 'SV_DEMO_001', name: 'Sinh viên Mẫu 001', email: 'sv001@example.com', className: 'Lớp Mẫu 01-K69', room: 'B5-101', phone: 'DEMO_PHONE_001', username: 'SV_DEMO_001', password: 'DemoSV@2026', status: 'Đang ở', checkoutNote: '' },
+                { mssv: 'SV_DEMO_002', name: 'Sinh viên Mẫu 002', email: 'sv002@example.com', className: 'Lớp Mẫu 02-K69', room: 'B5-101', phone: 'DEMO_PHONE_002', username: 'SV_DEMO_002', password: 'DemoSV@2026', status: 'Đang ở', checkoutNote: '' },
+                { mssv: 'SV_DEMO_003', name: 'Sinh viên Mẫu 003', email: 'sv003@example.com', className: 'Lớp Mẫu 03-K69', room: 'B5-102', phone: 'DEMO_PHONE_003', username: 'SV_DEMO_003', password: 'DemoSV@2026', status: 'Đang ở', checkoutNote: '' }
             ],
             repairs: [
-                { id: 'SC001', room: 'B5-101', asset: 'Vòi sen / Nước', desc: 'Vòi sen phòng tắm bị rò nước mạnh', image: '', reporter: 'Lê Văn Huy (202414174)', date: '14/10/2026', status: 'Đang xử lý', reply: 'Đã cử thợ kỹ thuật lên tầng 1 kiểm tra' },
-                { id: 'SC002', room: 'B5-102', asset: 'Điều hòa', desc: 'Điều hòa bật không mát, báo đèn nhấp nháy', image: '', reporter: 'Nguyễn Minh Tuấn (202415201)', date: '15/10/2026', status: 'Đang chờ', reply: 'Chưa phản hồi' }
+                { id: 'SC001', room: 'B5-101', asset: 'Vòi sen / Nước', desc: 'Vòi sen phòng tắm bị rò nước mạnh', image: '', reporter: 'Sinh viên Mẫu 001 (SV_DEMO_001)', date: '14/10/2026', status: 'Đang xử lý', reply: 'Đã cử thợ kỹ thuật lên tầng 1 kiểm tra' },
+                { id: 'SC002', room: 'B5-102', asset: 'Điều hòa', desc: 'Điều hòa bật không mát, báo đèn nhấp nháy', image: '', reporter: 'Sinh viên Mẫu 003 (SV_DEMO_003)', date: '15/10/2026', status: 'Đang chờ', reply: 'Chưa phản hồi' }
             ],
             feedbacks: [
-                { id: 'PA01', student: 'Lê Văn Huy (202414174)', title: 'Đề xuất bổ sung thêm máy giặt tầng 1', content: 'Cuối tuần máy giặt khu B5 thường xuyên quá tải, mong BQL bổ sung thêm.', date: '12/10/2026', status: 'Đã giải quyết', response: 'BQL đã ghi nhận và lên kế hoạch lắp thêm 2 máy giặt vào tháng tới.' }
+                { id: 'PA01', student: 'Sinh viên Mẫu 001 (SV_DEMO_001)', title: 'Đề xuất bổ sung thêm máy giặt tầng 1', content: 'Cuối tuần máy giặt khu B5 thường xuyên quá tải, mong BQL bổ sung thêm.', date: '12/10/2026', status: 'Đã giải quyết', response: 'BQL đã ghi nhận và lên kế hoạch lắp thêm 2 máy giặt vào tháng tới.' }
             ],
             bills: [
                 { id: 'HD1001', room: 'B5-101', month: '10/2026', roomFee: 900000, utilFee: 320000, status: 'Chưa thanh toán' },
@@ -937,9 +936,9 @@
         // ============================================================================
         function downloadExcelTemplate() {
             const sampleData = [
-                { "MSSV": "202415888", "HoTen": "Đỗ Hoàng Long", "LopKhoa": "Điện tử 05-K69", "MaPhong": "B5-101", "SDT": "0988111222", "Email": "long.dh2415888@sis.hust.edu.vn", "TenDangNhap": "202415888", "MatKhau": "sv123456" },
-                { "MSSV": "202415999", "HoTen": "Trần Quỳnh Nga", "LopKhoa": "Vật lý Kỹ thuật 02-K69", "MaPhong": "B5-102", "SDT": "0977333444", "Email": "nga.tq2415999@sis.hust.edu.vn", "TenDangNhap": "202415999", "MatKhau": "sv123456" },
-                { "MSSV": "202414174", "HoTen": "Lê Văn Huy", "LopKhoa": "Điện tử 10-K69", "MaPhong": "B5-101", "SDT": "0988123456", "Email": "huy.lv2414174@sis.hust.edu.vn", "TenDangNhap": "202414174", "MatKhau": "sv123456" }
+                { "MSSV": "SV_DEMO_101", "HoTen": "Sinh viên Mẫu 101", "LopKhoa": "Lớp Mẫu 01-K69", "MaPhong": "B5-101", "SDT": "DEMO_PHONE_101", "Email": "sv101@example.com", "TenDangNhap": "SV_DEMO_101", "MatKhau": "DemoSV@2026" },
+                { "MSSV": "SV_DEMO_102", "HoTen": "Sinh viên Mẫu 102", "LopKhoa": "Lớp Mẫu 02-K69", "MaPhong": "B5-102", "SDT": "DEMO_PHONE_102", "Email": "sv102@example.com", "TenDangNhap": "SV_DEMO_102", "MatKhau": "DemoSV@2026" },
+                { "MSSV": "SV_DEMO_103", "HoTen": "Sinh viên Mẫu 103", "LopKhoa": "Lớp Mẫu 03-K69", "MaPhong": "B5-101", "SDT": "DEMO_PHONE_103", "Email": "sv103@example.com", "TenDangNhap": "SV_DEMO_103", "MatKhau": "DemoSV@2026" }
             ];
 
             if (typeof XLSX !== 'undefined') {
@@ -976,9 +975,9 @@
                 const className = String(row["LopKhoa"] || row["Lớp"] || row["Lop"] || row["Khoa"] || "K69 - HUST").trim();
                 const room = String(row["MaPhong"] || row["Phòng"] || row["Phong"] || "B5-101").trim();
                 const phone = String(row["SDT"] || row["Số điện thoại"] || row["Phone"] || "Chưa cập nhật").trim();
-                const email = String(row["Email"] || row["email"] || `${mssv}@sis.hust.edu.vn`).trim();
+                const email = String(row["Email"] || row["email"] || `${mssv.toLowerCase()}@example.com`).trim();
                 const username = String(row["TenDangNhap"] || row["Tên đăng nhập"] || row["Username"] || mssv).trim();
-                const password = String(row["MatKhau"] || row["Mật khẩu"] || row["Password"] || "sv123456").trim();
+                const password = String(row["MatKhau"] || row["Mật khẩu"] || row["Password"] || "DemoSV@2026").trim();
 
                 const existingIdx = db.students.findIndex(s => s.mssv === mssv || s.username === username);
                 if (existingIdx >= 0) {
@@ -1183,7 +1182,7 @@
             let matchedAccounts = [];
             if (db.managerAccount.email.toLowerCase() === emailInput) {
                 matchedAccounts.push({
-                    roleName: 'Cô Quản lý Tòa nhà B5',
+                    roleName: 'Cô Quản lý Tòa nhà B5 (Demo)',
                     username: db.managerAccount.username,
                     password: db.managerAccount.password
                 });
@@ -1262,7 +1261,7 @@
         }
 
         function quickFillStudent() {
-            const sv = db.students.find(s => s.mssv === '202414174') || db.students[0];
+            const sv = db.students.find(s => s.mssv === 'SV_DEMO_001') || db.students[0];
             if (!sv) return;
             const userInp = document.getElementById('loginUsername');
             const passInp = document.getElementById('loginPassword');
@@ -1334,7 +1333,6 @@
                 ? 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-700'
                 : 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-blue-700';
 
-            // ẨN "TỔNG QUAN & THỐNG KÊ" VÀ "PHÒNG & CƠ SỞ VẬT CHẤT" BÊN TÀI KHOẢN SINH VIÊN
             document.getElementById('nav-dashboard').classList.toggle('hidden', !isManager);
             document.getElementById('mnav-dashboard').classList.toggle('hidden', !isManager);
             document.getElementById('nav-rooms').classList.toggle('hidden', !isManager);
@@ -1356,7 +1354,6 @@
             document.getElementById('repairSubmitBox').classList.toggle('hidden', isManager);
             document.getElementById('feedbackSubmitBox').classList.toggle('hidden', isManager);
 
-            // Nếu là Quản lý thì mở Tổng quan, nếu là Sinh viên thì mở thẳng Hồ sơ Cá nhân
             showSection(isManager ? 'dashboard' : 'accounts');
             renderAll();
         }
@@ -1403,7 +1400,6 @@
 
         function showSection(sec) {
             const isManager = currentUser && currentUser.role === 'manager';
-            // Ngăn sinh viên mở tab Tổng quan hoặc Phòng
             if (!isManager && (sec === 'dashboard' || sec === 'rooms')) {
                 sec = 'accounts';
             }
@@ -1448,7 +1444,7 @@
             document.getElementById('accUsername').value = document.getElementById('accMSSV').value.trim();
         }
         function generateRandomPass() {
-            document.getElementById('accPassword').value = 'sv' + Math.floor(100000 + Math.random() * 900000);
+            document.getElementById('accPassword').value = 'DemoSV' + Math.floor(1000 + Math.random() * 9000);
         }
         function toggleRowPassword(username) {
             visiblePasswords[username] = !visiblePasswords[username];
@@ -1459,7 +1455,7 @@
             if (currentUser.role !== 'manager') return;
             const mssv = document.getElementById('accMSSV').value.trim();
             const name = document.getElementById('accName').value.trim();
-            const email = document.getElementById('accEmail').value.trim() || `${mssv}@sis.hust.edu.vn`;
+            const email = document.getElementById('accEmail').value.trim() || `${mssv.toLowerCase()}@example.com`;
             const className = document.getElementById('accClass').value.trim() || 'K69 - HUST';
             const phone = document.getElementById('accPhone').value.trim() || 'Chưa cập nhật';
             const room = document.getElementById('accRoom').value;
@@ -1602,7 +1598,6 @@
                 document.getElementById('repRoom').innerHTML = db.rooms.map(r => `<option value="${r.id}">Phòng ${r.id}</option>`).join('');
             }
 
-            // Hiển thị banner & badge thông báo trả phòng cho Cô Quản lý
             const pendingList = db.students.filter(s => s.status === 'Chờ duyệt trả phòng');
             const navBadge = document.getElementById('navCheckoutBadge');
             const banner = document.getElementById('pendingCheckoutBanner');
@@ -1680,12 +1675,6 @@
                         <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-red-50 border border-red-200 font-bold text-red-700">${s.room}</span></td>
                         <td class="p-2.5 text-gray-500">${s.className || ''}<br><span class="text-[10px] text-gray-400">${s.phone || ''}</span></td>
                         <td class="p-2.5 font-mono text-[11px] font-bold text-blue-700">${s.username}</td>
-                        <td class="p-2.5 font-mono text-[11px] whitespace-nowrap">
-                            <span class="bg-gray-100 px-1.5 py-0.5 rounded border">${displayPass}</span>
-                            <button onclick="toggleRowPassword('${s.username}')" class="ml-1 text-gray-500 hover:text-gray-800 p-0.5">
-                                <i class="fas ${isShown ? 'fa-eye-slash' : 'fa-eye'}"></i>
-                            </button>
-                        </td>
                         <td class="p-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${stColor}">${s.status}</span></td>
                         <td class="p-2.5 text-right space-x-1 whitespace-nowrap">
                             ${checkoutBtns}
