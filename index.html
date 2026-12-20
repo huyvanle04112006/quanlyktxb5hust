@@ -1237,7 +1237,7 @@
         }
 
         // ============================================================================
-        // ĐĂNG NHẬP & CHỌN NHANH MẬT KHẨU
+        // ĐĂNG NHẬP & CHỌN NHANH MẬT KHẨU (ĐÃ SỬA: TỰ ĐỘNG ĐĂNG NHẬP)
         // ============================================================================
         function toggleLoginPass() {
             const inp = document.getElementById('loginPassword');
@@ -1252,23 +1252,22 @@
         }
 
         function quickFillManager() {
-            const userInp = document.getElementById('loginUsername');
-            const passInp = document.getElementById('loginPassword');
-            userInp.value = db.managerAccount.username;
-            passInp.value = db.managerAccount.password;
+            document.getElementById('loginUsername').value = db.managerAccount.username;
+            document.getElementById('loginPassword').value = db.managerAccount.password;
             document.getElementById('loginError').classList.add('hidden');
-            document.getElementById('btnSubmitLogin').focus();
+            document.getElementById('btnSubmitLogin').click();
         }
 
         function quickFillStudent() {
+            if (!db.students || db.students.length === 0) {
+                db.students = JSON.parse(JSON.stringify(defaultData.students));
+            }
             const sv = db.students.find(s => s.mssv === 'SV_DEMO_001') || db.students[0];
             if (!sv) return;
-            const userInp = document.getElementById('loginUsername');
-            const passInp = document.getElementById('loginPassword');
-            userInp.value = sv.username || sv.mssv;
-            passInp.value = sv.password;
+            document.getElementById('loginUsername').value = sv.username || sv.mssv;
+            document.getElementById('loginPassword').value = sv.password;
             document.getElementById('loginError').classList.add('hidden');
-            document.getElementById('btnSubmitLogin').focus();
+            document.getElementById('btnSubmitLogin').click();
         }
 
         function handleLogin(e) {
